@@ -13,4 +13,12 @@
 
 ↓
 
-     dont expect me wanting to be friends w strangers easily (unless we've talked b4 or friend of friends) 
+     dont expect me wanting to be friends w strangers easily (unless we've talked b4 or friend of friends)
+
+&ensp;
+
+&ensp;
+
+<img src="https://files.catbox.moe/zgeir3.png" width="300" />
+
+thanks gf @obsessedgojo for drawing me with my favorite food ♡
