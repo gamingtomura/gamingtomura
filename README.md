@@ -13,7 +13,7 @@
 
 ↓
 
-     dont expect me wanting to be friends w strangers easily (unless we've talked b4 or friend of friends)
+     dont expect me wanting to be friends w strangers easily (unless we've talked b4 or friend of friends) , tomura fictkin dbls iwc unless we're friends  i swear im cool
 
 &ensp;
 
